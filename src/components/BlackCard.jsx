@@ -23,7 +23,7 @@ function BlackCard(){
             {/* LEFT-CARD */}
 
         <div className="card-left" style={{display:"flex",padding:"80px 0"}}>
-     <div style={{width: "900px" , height:"750px" , backgroundColor:"#1E1919", marginTop: "50px"}}>
+     <div style={{width: "1200px" , height:"750px" , backgroundColor:"#1E1919", marginTop: "50px"}}>
         <video src={video} autoPlay muted type="video/mp4" style={{width:"800px" , height:"800px", margin:"40px",}} /> 
     </div>
             </div>
